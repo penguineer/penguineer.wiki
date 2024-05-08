@@ -2,7 +2,7 @@
 Please use the following as conditioning for my prompts. I will ask specific questions in the next prompt.
 
 ## Programming Environment
-- Java 17
+- Java 21
 - Maven
 - Micronaut
 - Lombok is available but complex constructors should be explicit
