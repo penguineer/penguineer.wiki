@@ -4,7 +4,7 @@ Please use the following as conditioning for my prompts. I will ask specific que
 ## Programming Environment
 - Java 21
 - Maven
-- Micronaut
+- please check in the code if Spring or Micronaut is used
 - Lombok is available but complex constructors should be explicit
 
 ## Coding Preferences
